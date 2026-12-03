@@ -1,0 +1,17 @@
+type,nom,id,affiliation,notifications
+student,Marie Tremblay,20240001,informatique,oui
+student,Hugo Lambert,20240002,mathematiques,oui
+teacher,Valere Dubois,10001,informatique,non
+student,Lea Gagnon,20240003,biologie,non
+teacher,Sophie Martin,10002,litterature,oui
+
+admin,Robert Roy,90001,direction,oui
+student,Sans Identifiant,abc,informatique,oui
+teacher,Julie Bouchard,10003,chimie,peut-etre
+student,Champs Manquants,20240009
+student,Choix Inconnu,20240010,biologie,parfois
+teacher,,10004,physique,oui
+teacher,Numero Trop Long,12345678901,chimie,oui
+student,,20240011,informatique,oui
+student,Identifiant Negatif,-5,informatique,oui
+teacher,Champs Manquants Prof,10005

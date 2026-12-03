@@ -1,42 +1,23 @@
+cmake_minimum_required(VERSION 3.16)
+project(Bibliotheque LANGUAGES CXX)
 
-cmake_minimum_required(VERSION 3.10)
-
-project(POO_Remise3 LANGUAGES CXX)
-
-# Version du langage
-set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_CXX_EXTENSIONS OFF)
 
-set(SOURCES
-    private/Books/AudioBook.cpp
-    private/Books/Book.cpp
-    private/Books/EBook.cpp
-    private/Books/PhysicalBook.cpp
-    private/Library.cpp
-    private/Members/Member.cpp
-    private/Members/StudentMember.cpp
-    private/Members/TeacherMember.cpp
-)
+file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS Private/*.cpp)
+add_executable(build main.cpp ${SOURCES})
 
-# Creation de l'executable
-add_executable(POO
-    main.cpp
-    ${SOURCES}
-)
+# Seul Public est expose : les inclusions s'ecrivent avec leur
+# sous-dossier, par exemple #include "Books/Book.h".
+target_include_directories(build PRIVATE Public)
 
-# Dossier des fichiers d'en-tete
-target_include_directories(POO PRIVATE
-    "${CMAKE_CURRENT_SOURCE_DIR}/public"
-)
+if (MSVC)
+    target_compile_options(build PRIVATE /W4)
+else ()
+    target_compile_options(build PRIVATE -Wall -Wextra -Wpedantic)
+endif ()
 
-# Avertissements de compilation
-if(MSVC)
-    target_compile_options(POO PRIVATE /W4)
-else()
-    target_compile_options(POO PRIVATE
-        -Wall
-        -Wextra
-        -Wpedantic
-    )
-endif()
+# Les fichiers CSV sont lus depuis le dossier d'execution.
+configure_file(books.csv ${CMAKE_BINARY_DIR}/books.csv COPYONLY)
+configure_file(members.csv ${CMAKE_BINARY_DIR}/members.csv COPYONLY)
+configure_file(library_attendu.log ${CMAKE_BINARY_DIR}/library_attendu.log COPYONLY)

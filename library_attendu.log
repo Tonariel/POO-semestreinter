@@ -1,0 +1,156 @@
+[1] [ERREUR] fichier introuvable : inventaire.csv
+[2] [IGNORE] mystere,Livre inconnu,Personne,???
+[3] [IGNORE] physical,Sans etat,Auteur Anonyme,XX-01
+[4] [IGNORE] physical,Etat inconnu,Auteur Anonyme,XX-02,abime
+[5] [IGNORE] ebook,Fichier corrompu,Auteur Anonyme,https://biblio.uqac.ca/corrompu,beaucoup
+[6] [IGNORE] audio,Sans licence,Auteur Anonyme,Lecteur Anonyme,60,0
+[7] [IGNORE] ebook,,Auteur Anonyme,https://biblio.uqac.ca/sans-titre,2
+[8] [IGNORE] audio,Sans narrateur,Auteur Anonyme,60,1
+[9] [IGNORE] physical,,Auteur Anonyme,XX-03,bon
+[10] [IGNORE] physical,Sans auteur,,XX-04,bon
+[11] [IGNORE] ebook,Champs manquants,Auteur Anonyme,https://biblio.uqac.ca/manquant
+[12] [IGNORE] ebook,Sans auteur,,https://biblio.uqac.ca/sans-auteur,2
+[13] [IGNORE] ebook,Taille vide,Auteur Anonyme,https://biblio.uqac.ca/vide,
+[14] [IGNORE] audio,,Auteur Anonyme,Lecteur Anonyme,60,1
+[15] [IGNORE] audio,Sans auteur,,Lecteur Anonyme,60,1
+[16] [IGNORE] audio,Duree invalide,Auteur Anonyme,Lecteur Anonyme,longue,2
+[17] [CHARGEMENT] Dune (Papier)
+[18] [CHARGEMENT] Les Miserables (Papier)
+[19] [CHARGEMENT] Le Seigneur des anneaux (Papier)
+[20] [CHARGEMENT] Notre-Dame de Paris (Papier)
+[21] [CHARGEMENT] Le Comte de Monte-Cristo (Papier)
+[22] [CHARGEMENT] Fondation (Numerique)
+[23] [CHARGEMENT] 1984 (Numerique)
+[24] [CHARGEMENT] Le Meilleur des mondes (Numerique)
+[25] [CHARGEMENT] Le Petit Prince (Audio)
+[26] [CHARGEMENT] L'Etranger (Audio)
+[27] [CHARGEMENT] Les Trois Mousquetaires (Audio)
+[28] [ERREUR] fichier introuvable : membres_2025.csv
+[29] [IGNORE] admin,Robert Roy,90001,direction,oui
+[30] [IGNORE] student,Sans Identifiant,abc,informatique,oui
+[31] [IGNORE] teacher,Julie Bouchard,10003,chimie,peut-etre
+[32] [IGNORE] student,Champs Manquants,20240009
+[33] [IGNORE] student,Choix Inconnu,20240010,biologie,parfois
+[34] [IGNORE] teacher,,10004,physique,oui
+[35] [IGNORE] teacher,Numero Trop Long,12345678901,chimie,oui
+[36] [IGNORE] student,,20240011,informatique,oui
+[37] [IGNORE] student,Identifiant Negatif,-5,informatique,oui
+[38] [IGNORE] teacher,Champs Manquants Prof,10005
+[39] [CHARGEMENT] Marie Tremblay (Etudiant)
+[40] [CHARGEMENT] Hugo Lambert (Etudiant)
+[41] [CHARGEMENT] Valere Dubois (Enseignant)
+[42] [CHARGEMENT] Lea Gagnon (Etudiant)
+[43] [CHARGEMENT] Sophie Martin (Enseignant)
+[44] [TRI] titre : 1984, Dune, Fondation, L'Etranger, Le Comte de Monte-Cristo, Le Meilleur des mondes, Le Petit Prince, Le Seigneur des anneaux, Les Miserables, Les Trois Mousquetaires, Notre-Dame de Paris
+[45] [TRI] auteur : L'Etranger, Le Meilleur des mondes, Le Comte de Monte-Cristo, Les Trois Mousquetaires, Le Petit Prince, Dune, 1984, Fondation, Le Seigneur des anneaux, Les Miserables, Notre-Dame de Paris
+[46] [TRI] etat : Les Miserables, L'Etranger, Le Meilleur des mondes, Le Comte de Monte-Cristo, Les Trois Mousquetaires, Le Petit Prince, Dune, 1984, Fondation, Le Seigneur des anneaux, Notre-Dame de Paris
+[47] [ETAT] Dune : AvailableState -> CheckedOutState
+[48] [EMPRUNT] Marie Tremblay -> Dune
+[49] [REFUS] Marie Tremblay -> Dune (deja emprunte par ce membre)
+[50] [REFUS] Hugo Lambert -> Dune (CheckedOutState, en attente)
+[51] [REFUS] Hugo Lambert -> Dune (CheckedOutState, en attente)
+[52] [REFUS] Valere Dubois -> Dune (CheckedOutState)
+[53] [REFUS] Lea Gagnon -> Les Miserables (DamagedState)
+[54] [REFUS] Sophie Martin -> Les Miserables (DamagedState)
+[55] [EMPRUNT] Hugo Lambert -> Fondation
+[56] [EMPRUNT] Lea Gagnon -> Fondation
+[57] [REFUS] Hugo Lambert -> Fondation (deja emprunte par ce membre)
+[58] [ETAT] L'Etranger : AvailableState -> CheckedOutState
+[59] [EMPRUNT] Valere Dubois -> L'Etranger
+[60] [REFUS] Marie Tremblay -> L'Etranger (CheckedOutState, en attente)
+[61] [REFUS] Sophie Martin -> L'Etranger (CheckedOutState, en attente)
+[62] [EMPRUNT] Sophie Martin -> Le Petit Prince
+[63] [ETAT] Le Petit Prince : AvailableState -> CheckedOutState
+[64] [EMPRUNT] Lea Gagnon -> Le Petit Prince
+[65] [REFUS] Marie Tremblay -> Le Petit Prince (CheckedOutState, en attente)
+[66] [EMPRUNT] Hugo Lambert -> 1984
+[67] [REFUS] Hugo Lambert -> Le Meilleur des mondes (limite atteinte)
+[68] [REFUS] Lea Gagnon -> Dune (limite atteinte)
+[69] [ETAT] Le Seigneur des anneaux : AvailableState -> ReservedState
+[70] [ETAT] Le Seigneur des anneaux : ReservedState -> CheckedOutState
+[71] [EMPRUNT] Sophie Martin -> Le Seigneur des anneaux
+[72] [PANIER] Sophie Martin : emprunter Le Comte de Monte-Cristo
+[73] [PANIER] Valere Dubois : emprunter Notre-Dame de Paris
+[74] [PANIER] Valere Dubois : emprunter Le Comte de Monte-Cristo
+[75] [PANIER] Valere Dubois : emprunter Les Trois Mousquetaires
+[76] [PANIER] Sophie Martin : emprunter Le Meilleur des mondes
+[77] [RETRAIT] Sophie Martin : emprunter Le Meilleur des mondes
+[78] [RETRAIT] Valere Dubois : emprunter Les Trois Mousquetaires
+[79] [VALIDATION] Valere Dubois : 2 commande(s)
+[80] [ETAT] Notre-Dame de Paris : AvailableState -> CheckedOutState
+[81] [EMPRUNT] Valere Dubois -> Notre-Dame de Paris
+[82] [ETAT] Le Comte de Monte-Cristo : AvailableState -> CheckedOutState
+[83] [EMPRUNT] Valere Dubois -> Le Comte de Monte-Cristo
+[84] [VALIDATION] Sophie Martin : 1 commande(s)
+[85] [REFUS] Sophie Martin -> Le Comte de Monte-Cristo (CheckedOutState, en attente)
+[86] [ANNULATION COMMANDE] Valere Dubois : 2 operation(s)
+[87] [ANNULATION] Valere Dubois rend Le Comte de Monte-Cristo
+[88] [ETAT] Le Comte de Monte-Cristo : CheckedOutState -> AvailableState
+[89] [NOTIFICATION] Sophie Martin : Le Comte de Monte-Cristo disponible
+[90] [ANNULATION] Valere Dubois rend Notre-Dame de Paris
+[91] [ETAT] Notre-Dame de Paris : CheckedOutState -> AvailableState
+[92] [ETAT] Le Comte de Monte-Cristo : AvailableState -> CheckedOutState
+[93] [EMPRUNT] Sophie Martin -> Le Comte de Monte-Cristo
+[94] [ANNULATION COMMANDE] Sophie Martin : 1 operation(s)
+[95] [ANNULATION] Sophie Martin rend Le Comte de Monte-Cristo
+[96] [ETAT] Le Comte de Monte-Cristo : CheckedOutState -> AvailableState
+[97] [REFUS] Hugo Lambert <- Dune (aucun emprunt)
+[98] [REFUS] Valere Dubois <- Dune (aucun emprunt)
+[99] [RETOUR] Marie Tremblay <- Dune
+[100] [ETAT] Dune : CheckedOutState -> AvailableState
+[101] [NOTIFICATION] Hugo Lambert : Dune disponible
+[102] [REFUS] Hugo Lambert -> Dune (limite atteinte)
+[103] [RETOUR] Hugo Lambert <- 1984
+[104] [ETAT] Dune : AvailableState -> CheckedOutState
+[105] [EMPRUNT] Hugo Lambert -> Dune
+[106] [RETOUR] Valere Dubois <- L'Etranger
+[107] [ETAT] L'Etranger : CheckedOutState -> AvailableState
+[108] [NOTIFICATION] Marie Tremblay : L'Etranger disponible
+[109] [NOTIFICATION] Sophie Martin : L'Etranger disponible
+[110] [ETAT] L'Etranger : AvailableState -> CheckedOutState
+[111] [EMPRUNT] Marie Tremblay -> L'Etranger
+[112] [ANNULATION COMMANDE] Valere Dubois : 1 operation(s)
+[113] [REFUS] annulation : Valere Dubois ne peut pas reprendre L'Etranger (CheckedOutState)
+[114] [REFUS] Sophie Martin -> L'Etranger (CheckedOutState, en attente)
+[115] [RETOUR] Lea Gagnon <- Le Petit Prince
+[116] [ETAT] Le Petit Prince : CheckedOutState -> AvailableState
+[117] [NOTIFICATION] Marie Tremblay : Le Petit Prince disponible
+[118] [ETAT] Le Petit Prince : AvailableState -> CheckedOutState
+[119] [EMPRUNT] Marie Tremblay -> Le Petit Prince
+[120] [RETOUR] Sophie Martin <- Le Petit Prince
+[121] [ETAT] Le Petit Prince : CheckedOutState -> AvailableState
+[122] [PANIER] Lea Gagnon : rendre Fondation
+[123] [RETRAIT] Lea Gagnon : rendre Fondation
+[124] [VALIDATION] Lea Gagnon : 0 commande(s)
+[125] [RETOUR] Lea Gagnon <- Fondation
+[126] [ANNULATION COMMANDE] Lea Gagnon : 1 operation(s)
+[127] [ANNULATION] Lea Gagnon reprend Fondation
+[128] [REFUS] Valere Dubois <- L'Etranger (aucun emprunt)
+[129] [REFUS] panier de Hugo Lambert : emprunter Le Meilleur des mondes pour Marie Tremblay
+[130] [REFUS] panier de Hugo Lambert : rendre L'Etranger pour Marie Tremblay
+[131] [ETAT] Notre-Dame de Paris : AvailableState -> ReservedState
+[132] [ETAT] Notre-Dame de Paris : ReservedState -> CheckedOutState
+[133] [EMPRUNT] Sophie Martin -> Notre-Dame de Paris
+[134] [RETOUR] Marie Tremblay <- Le Petit Prince
+[135] [REFUS] Marie Tremblay -> Dune (CheckedOutState, en attente)
+[136] [REFUS] Sophie Martin -> Dune (CheckedOutState, en attente)
+[137] [RETOUR] Hugo Lambert <- Dune
+[138] [ETAT] Dune : CheckedOutState -> AvailableState
+[139] [NOTIFICATION] Sophie Martin : Dune disponible
+[140] [ETAT] Dune : AvailableState -> CheckedOutState
+[141] [EMPRUNT] Sophie Martin -> Dune
+[142] [ANNULATION COMMANDE] Hugo Lambert : 1 operation(s)
+[143] [REFUS] annulation : Hugo Lambert ne peut pas reprendre Dune (CheckedOutState, en attente)
+[144] [RETOUR] Sophie Martin <- Dune
+[145] [ETAT] Dune : CheckedOutState -> AvailableState
+[146] [NOTIFICATION] Hugo Lambert : Dune disponible
+[147] [EMPRUNT] Sophie Martin -> Les Trois Mousquetaires
+[148] [ETAT] Les Trois Mousquetaires : AvailableState -> ReservedState
+[149] [RETOUR] Sophie Martin <- Les Trois Mousquetaires
+[150] [ANNULATION COMMANDE] Lea Gagnon : 1 operation(s)
+[151] [ANNULATION] Lea Gagnon reprend Le Petit Prince
+[152] [ANNULATION COMMANDE] Lea Gagnon : 1 operation(s)
+[153] [ANNULATION] Lea Gagnon rend Le Petit Prince
+[154] [ANNULATION COMMANDE] Lea Gagnon : 1 operation(s)
+[155] [ANNULATION] Lea Gagnon rend Fondation
+[156] [PANIER] Marie Tremblay : emprunter Le Meilleur des mondes

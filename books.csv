@@ -1,0 +1,28 @@
+type,titre,auteur,champs propres au type
+physical,Dune,Frank Herbert,SF-12,bon
+physical,Les Miserables,Victor Hugo,CL-03,endommage
+physical,Le Seigneur des anneaux,J.R.R. Tolkien,FA-07,bon
+physical,Notre-Dame de Paris,Victor Hugo,CL-04,bon
+physical,Le Comte de Monte-Cristo,Alexandre Dumas,CL-01,bon
+ebook,Fondation,Isaac Asimov,https://biblio.uqac.ca/fondation,4
+ebook,1984,George Orwell,https://biblio.uqac.ca/1984,2
+ebook,Le Meilleur des mondes,Aldous Huxley,https://biblio.uqac.ca/huxley,3
+audio,Le Petit Prince,Antoine de Saint-Exupery,Bernard Giraudeau,96,2
+audio,L'Etranger,Albert Camus,Michael Lonsdale,210,1
+audio,Les Trois Mousquetaires,Alexandre Dumas,Jean Topart,540,3
+
+mystere,Livre inconnu,Personne,???
+physical,Sans etat,Auteur Anonyme,XX-01
+physical,Etat inconnu,Auteur Anonyme,XX-02,abime
+ebook,Fichier corrompu,Auteur Anonyme,https://biblio.uqac.ca/corrompu,beaucoup
+audio,Sans licence,Auteur Anonyme,Lecteur Anonyme,60,0
+ebook,,Auteur Anonyme,https://biblio.uqac.ca/sans-titre,2
+audio,Sans narrateur,Auteur Anonyme,60,1
+physical,,Auteur Anonyme,XX-03,bon
+physical,Sans auteur,,XX-04,bon
+ebook,Champs manquants,Auteur Anonyme,https://biblio.uqac.ca/manquant
+ebook,Sans auteur,,https://biblio.uqac.ca/sans-auteur,2
+ebook,Taille vide,Auteur Anonyme,https://biblio.uqac.ca/vide,
+audio,,Auteur Anonyme,Lecteur Anonyme,60,1
+audio,Sans auteur,,Lecteur Anonyme,60,1
+audio,Duree invalide,Auteur Anonyme,Lecteur Anonyme,longue,2
